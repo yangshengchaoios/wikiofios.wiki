@@ -1,1 +1,0 @@
-Eliminate Effects Between Unrelated Things
